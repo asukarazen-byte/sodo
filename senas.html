@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aprender lengua de señas | CONECTA+</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-icon">C+</span><span>CONECTA<span class="plus">+</span></span></a>
+  <button class="menu-toggle" aria-label="Abrir menú" onclick="toggleMenu()">☰</button>
+  <nav id="main-nav">
+    <a href="index.html">Inicio</a>
+    <a href="voz-texto.html">Voz a texto</a>
+    <a href="texto-voz.html">Texto a voz</a>
+    <a href="mensajes.html">Mensajes rápidos</a>
+    <a class="active" href="senas.html">Lengua de señas</a>
+    <a href="historial.html">Historial</a>
+  </nav>
+</header>
+<main class="container page-container">
+  <div class="page-intro"><a class="back-link" href="index.html">← Volver al inicio</a><span class="eyebrow">CONECTA+ / Aprendizaje accesible</span><h1>Aprender lengua de señas</h1></div>
+  
+<section class="tool-panel sign-learning">
+  <div class="tool-heading"><span class="feature-icon">🤟</span><div><h2>Aprende señas paso a paso</h2><p>Explora vocabulario cotidiano y recursos para aprender con videos.</p></div></div>
+  <div class="notice"><strong>Nota lingüística:</strong> no existe una única lengua de señas universal. Las lenguas de señas tienen gramáticas y vocabularios propios según las comunidades. Esta sección está orientada a la <strong>Lengua de Señas Peruana (LSP)</strong>; verifica cada seña con material confiable y personas sordas.</div>
+  <div class="sign-controls">
+    <input id="sign-search" type="search" placeholder="Buscar una palabra (ej. hola, gracias)" aria-label="Buscar vocabulario">
+    <select id="sign-category" aria-label="Filtrar por categoría"><option value="all">Todas las categorías</option><option value="saludos">Saludos</option><option value="cortesía">Cortesía</option><option value="personas">Personas</option><option value="necesidades">Necesidades</option></select>
+  </div>
+  <div class="sign-grid" id="sign-grid">
+    <article class="sign-card" data-category="saludos" data-word="hola"><div class="sign-symbol">👋</div><h3>Hola</h3><p>Saludo para iniciar una conversación.</p><a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=hola+lengua+de+se%C3%B1as+peruana">Ver videos de la seña ↗</a></article>
+    <article class="sign-card" data-category="cortesía" data-word="gracias"><div class="sign-symbol">🙏</div><h3>Gracias</h3><p>Expresar agradecimiento.</p><a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=gracias+lengua+de+se%C3%B1as+peruana">Ver videos de la seña ↗</a></article>
+    <article class="sign-card" data-category="cortesía" data-word="por favor"><div class="sign-symbol">💛</div><h3>Por favor</h3><p>Solicitar algo con cortesía.</p><a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=por+favor+lengua+de+se%C3%B1as+peruana">Ver videos de la seña ↗</a></article>
+    <article class="sign-card" data-category="cortesía" data-word="perdón"><div class="sign-symbol">🙌</div><h3>Perdón</h3><p>Disculparse o pedir comprensión.</p><a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=perdon+lengua+de+se%C3%B1as+peruana">Ver videos de la seña ↗</a></article>
+    <article class="sign-card" data-category="personas" data-word="nombre"><div class="sign-symbol">🧑</div><h3>Nombre</h3><p>Preguntar o compartir cómo se llama alguien.</p><a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=nombre+lengua+de+se%C3%B1as+peruana">Ver videos de la seña ↗</a></article>
+    <article class="sign-card" data-category="personas" data-word="familia"><div class="sign-symbol">👨‍👩‍👧</div><h3>Familia</h3><p>Hablar sobre la familia.</p><a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=familia+lengua+de+se%C3%B1as+peruana">Ver videos de la seña ↗</a></article>
+    <article class="sign-card" data-category="necesidades" data-word="ayuda"><div class="sign-symbol">🆘</div><h3>Ayuda</h3><p>Pedir apoyo o asistencia.</p><a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=ayuda+lengua+de+se%C3%B1as+peruana">Ver videos de la seña ↗</a></article>
+    <article class="sign-card" data-category="necesidades" data-word="agua"><div class="sign-symbol">💧</div><h3>Agua</h3><p>Comunicar que necesitas agua.</p><a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=agua+lengua+de+se%C3%B1as+peruana">Ver videos de la seña ↗</a></article>
+    <article class="sign-card" data-category="necesidades" data-word="baño"><div class="sign-symbol">🚻</div><h3>Baño</h3><p>Preguntar dónde está el baño.</p><a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=ba%C3%B1o+lengua+de+se%C3%B1as+peruana">Ver videos de la seña ↗</a></article>
+    <article class="sign-card" data-category="saludos" data-word="cómo estás"><div class="sign-symbol">🙂</div><h3>¿Cómo estás?</h3><p>Preguntar por el estado de otra persona.</p><a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=como+estas+lengua+de+se%C3%B1as+peruana">Ver videos de la seña ↗</a></article>
+    <article class="sign-card" data-category="saludos" data-word="adiós"><div class="sign-symbol">👋</div><h3>Adiós</h3><p>Despedirse al terminar una conversación.</p><a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=adios+lengua+de+se%C3%B1as+peruana">Ver videos de la seña ↗</a></article>
+    <article class="sign-card" data-category="personas" data-word="sordo"><div class="sign-symbol">🧏</div><h3>Persona sorda</h3><p>Aprende a hablar sobre identidad y comunidad con respeto.</p><a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=persona+sorda+lengua+de+se%C3%B1as+peruana">Ver videos de la seña ↗</a></article>
+  </div>
+  <p class="sign-empty" id="sign-empty" hidden>No se encontraron palabras con ese filtro.</p>
+  <p class="note">Los símbolos de las tarjetas son ilustrativos, no representan la forma real de las señas. Los enlaces llevan a búsquedas de videos para que puedas comparar y aprender de fuentes y docentes de LSP.</p>
+</section>
+
+
+<section class="tool-panel advanced-signs" id="avatar">
+ <div class="tool-heading"><span class="feature-icon">🧍</span><div><h2>Avatar 3D de lengua de señas</h2><p>Un prototipo interactivo para visualizar un personaje articulado y preparar futuras animaciones de LSP.</p></div></div>
+ <div class="avatar3d-layout">
+  <div class="avatar3d-view">
+   <div class="avatar3d-toolbar"><span class="avatar-live-dot"></span><span>VISTA 3D INTERACTIVA</span><button type="button" id="avatar-reset" class="avatar-icon-btn" aria-label="Restablecer vista" title="Restablecer vista">↺</button></div>
+   <div id="avatar3d-canvas" class="avatar3d-canvas" role="img" aria-label="Avatar humanoide tridimensional con manos articuladas"></div>
+   <div class="avatar3d-hint">Arrastra para girar · Usa la rueda para acercar</div>
+  </div>
+  <div class="avatar3d-tools">
+   <span class="eyebrow">TRADUCTOR VISUAL · PROTOTIPO</span>
+   <h3>Prepara una frase</h3>
+   <label for="avatar-text">Texto que deseas representar</label>
+   <textarea id="avatar-text" rows="3" placeholder="Escribe una frase, por ejemplo: Hola"></textarea>
+   <div class="avatar3d-presets"><button type="button" class="avatar-preset" data-text="Hola">Hola</button><button type="button" class="avatar-preset" data-text="Gracias">Gracias</button><button type="button" class="avatar-preset" data-text="Ayuda">Ayuda</button></div>
+   <button type="button" class="btn btn-primary avatar3d-play" id="avatar3d-play">▶ Reproducir demostración</button>
+   <div class="avatar3d-status" id="avatar3d-status" role="status">Avatar listo. Escribe una palabra para iniciar una demostración visual.</div>
+   <label class="avatar-speed-label" for="avatar-speed">Velocidad de animación</label><input id="avatar-speed" type="range" min="0.5" max="1.5" step="0.1" value="1">
+  </div>
+ </div>
+ <div class="notice avatar3d-notice"><strong>Importante:</strong> este prototipo demuestra el personaje 3D y la articulación básica de sus brazos y manos. Sus movimientos actuales son ilustrativos, no son traducciones ni señas LSP verificadas. Para convertirlo en traductor real, cada animación deberá construirse y validarse con personas sordas y especialistas en Lengua de Señas Peruana, incluyendo expresiones faciales y gramática.</div>
+</section>
+<section class="tool-panel camera-signs" id="camera">
+ <div class="tool-heading"><span class="feature-icon">📷</span><div><h2>Prueba de reconocimiento con cámara</h2><p>Prototipo de detección de manos para experimentar con la cámara.</p></div></div>
+ <div class="notice"><strong>Limitación:</strong> detectar una mano o pose no equivale a traducir LSP. Este prototipo solo intenta detectar presencia de manos, no reconocer palabras ni señas.</div>
+ <div class="camera-box"><video id="sign-video" autoplay playsinline muted></video><div class="camera-placeholder" id="camera-placeholder">La vista de cámara aparecerá aquí</div></div>
+ <div class="camera-controls"><button class="btn btn-primary" id="camera-start">Activar cámara</button><button class="btn" id="camera-stop">Detener cámara</button></div>
+ <p id="camera-status" role="status">La cámara está apagada. El video se procesa en tu navegador, no se sube a CONECTA+.</p>
+</section>
+</main>
+<footer>© 2026 CONECTA+ · La comunicación nos une, sin barreras.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.152.2/three.min.js"></script>
+<script src="avatar-3d.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
