@@ -1,42 +1,123 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Voz a texto | CONECTA+</title>
+  <title>CONECTA+ | Voz a texto</title>
   <link rel="stylesheet" href="estilos.css">
+  <script src="app.js" defer></script>
 </head>
+
 <body>
+
 <header class="topbar">
-  <a class="brand" href="index.html"><span class="brand-icon">C+</span><span>CONECTA<span class="plus">+</span></span></a>
-  <button class="menu-toggle" aria-label="Abrir menú" onclick="toggleMenu()">☰</button>
-  <nav id="main-nav">
+  <a class="brand" href="index.html">
+    <span class="brand-mark">C+</span>
+    <span>CONECTA<span class="plus">+</span></span>
+  </a>
+
+  <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+
+  <nav class="nav">
     <a href="index.html">Inicio</a>
+    <a href="senas.html">Cámara y señas</a>
     <a class="active" href="voz-texto.html">Voz a texto</a>
-    <a href="texto-voz.html">Texto a voz</a>
-    <a href="mensajes.html">Mensajes rápidos</a>
-    <a href="senas.html">Lengua de señas</a>
-    <a href="historial.html">Historial</a>
+    <a href="mensajes.html">Mensajes</a>
   </nav>
 </header>
-<main class="container page-container">
-  <div class="page-intro"><a class="back-link" href="index.html">← Volver al inicio</a><span class="eyebrow">CONECTA+ / Conversión de voz</span><h1>Voz a texto</h1></div>
-  
-<section class="tool-panel">
-  <div class="tool-heading"><span class="feature-icon">🎙️</span><div><h2>Escuchar y transcribir</h2><p>Presiona el botón y permite el acceso al micrófono para convertir la voz en texto.</p></div></div>
-  <div class="status" id="speech-status" role="status">Listo para comenzar</div>
-  <div class="transcript" id="transcript" aria-live="polite">El texto reconocido aparecerá aquí...</div>
-  <div class="button-row">
-    <button class="btn btn-primary" id="start-recognition">● Iniciar micrófono</button>
-    <button class="btn btn-secondary" id="stop-recognition">Detener</button>
-    <button class="btn btn-light" id="copy-transcript">Copiar texto</button>
-    <button class="btn btn-light" id="save-transcript">Guardar en historial</button>
+
+<main class="container page">
+
+  <a class="back-link" href="index.html">← Volver al inicio</a>
+
+  <div class="page-heading">
+    <span class="eyebrow">Comunicación por voz</span>
+    <h1>Convierte la voz en texto</h1>
+    <p>
+      Habla cerca del micrófono y la aplicación convertirá
+      tus palabras en texto para facilitar la comunicación.
+    </p>
   </div>
-  <p class="note">Nota: el reconocimiento de voz depende del navegador y normalmente requiere conexión a internet. Si no funciona, puedes escribir el mensaje en la sección Texto a voz.</p>
-</section>
+
+  <!-- CONVERSIÓN DE VOZ A TEXTO -->
+
+  <section class="panel">
+
+    <div class="tool-icon">🎙️</div>
+
+    <div class="actions">
+      <button class="btn primary" id="startRecognition">
+        ● Iniciar reconocimiento
+      </button>
+
+      <button class="btn secondary" id="stopRecognition" disabled>
+        Detener
+      </button>
+
+      <button class="btn secondary" id="clearTranscript">
+        Limpiar
+      </button>
+    </div>
+
+    <p class="status" id="recognitionStatus" role="status" aria-live="polite">
+      Pulsa iniciar y concede permiso para usar el micrófono.
+    </p>
+
+    <label for="transcript">Texto de la conversación</label>
+
+    <textarea
+      id="transcript"
+      rows="7"
+      placeholder="La transcripción aparecerá aquí. También puedes escribir o corregir el texto."
+    ></textarea>
+
+    <div class="actions">
+      <button class="btn primary" id="saveConversation">
+        💾 Guardar en el historial
+      </button>
+    </div>
+
+    <p class="hint">
+      Puedes editar el texto antes de guardarlo.
+      Tus conversaciones quedarán registradas con fecha y hora.
+    </p>
+
+  </section>
+
+  <!-- HISTORIAL -->
+
+  <section class="panel history-panel">
+
+    <div class="page-heading">
+      <span class="eyebrow">Tus registros</span>
+      <h2>📚 Historial de conversaciones</h2>
+      <p>
+        Consulta las conversaciones que hayas guardado anteriormente.
+      </p>
+    </div>
+
+    <div class="history-header">
+      <strong>Conversaciones guardadas</strong>
+
+      <button class="btn secondary" id="deleteAllHistory">
+        🗑️ Borrar historial
+      </button>
+    </div>
+
+    <p id="historyCount">0 conversaciones guardadas</p>
+
+    <div id="conversationHistory">
+      <p class="hint">Todavía no tienes conversaciones guardadas.</p>
+    </div>
+
+  </section>
 
 </main>
-<footer>© 2026 CONECTA+ · La comunicación nos une, sin barreras.</footer>
-<script src="app.js"></script>
+
+<footer>
+  © 2026 CONECTA+ · Comunicación accesible para todos
+</footer>
+
 </body>
 </html>

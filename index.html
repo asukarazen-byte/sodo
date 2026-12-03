@@ -3,71 +3,51 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CONECTA+ | Inicio</title>
+  <meta name="description" content="CONECTA+: herramientas de comunicación accesible.">
+  <title>CONECTA+ | Comunicación accesible</title>
   <link rel="stylesheet" href="estilos.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="index.html"><span class="brand-icon">C+</span><span>CONECTA<span class="plus">+</span></span></a>
-    <button class="menu-toggle" aria-label="Abrir menú" onclick="toggleMenu()">☰</button>
-    <nav id="main-nav">
-      <a class="active" href="index.html">Inicio</a>
-      <a href="voz-texto.html">Voz a texto</a>
-      <a href="texto-voz.html">Texto a voz</a>
-      <a href="mensajes.html">Mensajes rápidos</a>
-      <a href="senas.html">Lengua de señas</a>
-      <a href="historial.html">Historial</a>
-    </nav>
-  </header>
-
-  <main class="container">
-    <section class="hero">
-      <div class="hero-copy">
-        <span class="eyebrow">Comunicación para todos</span>
-        <h1>La comunicación<br><span>nos une.</span></h1>
-        <p>Una herramienta digital de apoyo que facilita el intercambio de mensajes entre personas sordas y oyentes, en casa, en clase o al realizar trámites.</p>
-        <a class="btn btn-primary" href="voz-texto.html">Comenzar ahora <span aria-hidden="true">→</span></a>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark">C+</span><span>CONECTA<span class="plus">+</span></span></a>
+  <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  <nav class="nav">
+    <a class="active" href="index.html">Inicio</a>
+    <a href="senas.html">Cámara y señas</a>
+    <a href="voz-texto.html">Voz a texto</a>
+    <a href="mensajes.html">Mensajes</a>
+  </nav>
+</header>
+<main class="container">
+  <section class="hero">
+    <div>
+      <span class="eyebrow">Comunicación para todos</span>
+      <h1>Entendernos es el primer paso para <span>conectar.</span></h1>
+      <p>CONECTA+ reúne herramientas sencillas para apoyar la comunicación entre personas sordas y oyentes: texto, voz y recursos para aprender Lengua de Señas Peruana.</p>
+      <div class="actions">
+        <a class="btn primary" href="senas.html">Explorar herramientas</a>
+        <a class="btn secondary" href="mensajes.html">Crear un mensaje</a>
       </div>
-      <div class="hero-art" aria-label="Ilustración de comunicación accesible">
-        <div class="bubble bubble-one">¡Hola!</div>
-        <div class="bubble bubble-two">¿En qué puedo ayudarte?</div>
-        <div class="people-icon">💬</div>
-        <div class="hero-caption">Entendernos es más fácil</div>
-      </div>
-    </section>
+    </div>
+    <div class="hero-art" aria-label="Ilustración de comunicación accesible">
+      <div class="bubble bubble-one">¡Hola!</div><div class="bubble bubble-two">👋</div>
+      <div class="person"><div class="person-head"></div><div class="person-body"></div><div class="person-arm"></div></div>
+      <div class="art-caption">Comunicación sin barreras</div>
+    </div>
+  </section>
 
-    <section class="section">
-      <div class="section-heading">
-        <span class="eyebrow">Herramientas principales</span>
-        <h2>¿Qué deseas hacer?</h2>
-        <p>Elige una herramienta para iniciar una conversación.</p>
-      </div>
-      <div class="feature-grid">
-        <a class="feature-card" href="voz-texto.html"><span class="feature-icon">🎙️</span><h3>Voz a texto</h3><p>Convierte las palabras habladas en texto visible.</p><span class="card-link">Abrir herramienta →</span></a>
-        <a class="feature-card" href="texto-voz.html"><span class="feature-icon">🔊</span><h3>Texto a voz</h3><p>Escribe un mensaje y escúchalo en voz alta.</p><span class="card-link">Abrir herramienta →</span></a>
-        <a class="feature-card" href="mensajes.html"><span class="feature-icon">💬</span><h3>Mensajes rápidos</h3><p>Utiliza frases comunes para comunicarte.</p><span class="card-link">Ver mensajes →</span></a>
-        <a class="feature-card" href="senas.html"><span class="feature-icon">🤟</span><h3>Aprender señas</h3><p>Consulta recursos básicos de lengua de señas.</p><span class="card-link">Aprender →</span></a>
-        <a class="feature-card" href="historial.html"><span class="feature-icon">🕘</span><h3>Historial</h3><p>Revisa los mensajes guardados en este dispositivo.</p><span class="card-link">Ver historial →</span></a>
-      </div>
-    </section>
+  <section class="section">
+    <div class="section-heading"><span class="eyebrow">Herramientas</span><h2>Elige cómo quieres comunicarte</h2><p>Accede rápidamente a las funciones principales de CONECTA+.</p></div>
+    <div class="feature-grid">
+      <a class="feature-card" href="senas.html"><span class="feature-icon">📷</span><h3>Cámara y señas</h3><p>Activa la cámara y prepara el espacio para integrar el reconocimiento de señas.</p><span class="card-link">Abrir herramienta →</span></a>
+      <a class="feature-card" href="voz-texto.html"><span class="feature-icon">🎙️</span><h3>Voz a texto</h3><p>Convierte el habla en texto para facilitar la lectura de la conversación.</p><span class="card-link">Abrir herramienta →</span></a>
+      <a class="feature-card" href="mensajes.html"><span class="feature-icon">💬</span><h3>Mensajes rápidos</h3><p>Escribe mensajes, escúchalos en español y copia el texto para compartirlo.</p><span class="card-link">Abrir herramienta →</span></a>
+    </div>
+  </section>
 
-
-    <section class="impact-section" aria-label="Beneficios de CONECTA+">
-      <div class="impact-heading"><span class="eyebrow">CONECTA+ en un solo lugar</span><h2>Más autonomía. Más conexión.</h2><p>Herramientas digitales sencillas que apoyan la comunicación cotidiana.</p></div>
-      <div class="impact-grid">
-        <article class="impact-card"><span>⚡</span><h3>Comunicación ágil</h3><p>Convierte voz en texto y texto en voz desde una interfaz sencilla.</p></article>
-        <article class="impact-card"><span>♿</span><h3>Diseño accesible</h3><p>Controles claros, navegación adaptable y soporte para teclado.</p></article>
-        <article class="impact-card"><span>🌱</span><h3>Aprendizaje continuo</h3><p>Explora recursos y expresiones para acercarte a la lengua de señas.</p></article>
-      </div>
-    </section>
-    <section class="cta-banner"><div><span class="eyebrow">Una tecnología con propósito</span><h2>Conecta. Comunica. Comprende.</h2><p>Empieza a utilizar las herramientas de apoyo de CONECTA+.</p></div><a class="btn btn-primary" href="mensajes.html">Explorar herramientas →</a></section>
-
-    <section class="info-strip" aria-label="Información sobre accesibilidad">
-      <span class="info-symbol">♥</span>
-      <div><h3>Una experiencia más inclusiva</h3><p>Diseñada para facilitar el intercambio de mensajes entre personas sordas y oyentes.</p></div>
-    </section>
-  </main>
-  <footer>© 2026 CONECTA+ · La comunicación nos une, sin barreras.</footer>
-  <script src="app.js"></script>
+  <section class="info-strip"><span class="info-symbol">💙</span><div><h3>Una herramienta de apoyo</h3><p>La tecnología facilita el intercambio, pero debe desarrollarse con la participación y validación de la comunidad sorda.</p></div></section>
+</main>
+<footer>© 2026 CONECTA+ · Comunicación accesible para todos</footer>
 </body>
 </html>

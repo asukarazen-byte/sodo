@@ -1,52 +1,209 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mensajes rápidos | CONECTA+</title>
-  <link rel="stylesheet" href="estilos.css">
-</head>
-<body>
-<header class="topbar">
-  <a class="brand" href="index.html"><span class="brand-icon">C+</span><span>CONECTA<span class="plus">+</span></span></a>
-  <button class="menu-toggle" aria-label="Abrir menú" onclick="toggleMenu()">☰</button>
-  <nav id="main-nav">
-    <a href="index.html">Inicio</a>
-    <a href="voz-texto.html">Voz a texto</a>
-    <a href="texto-voz.html">Texto a voz</a>
-    <a class="active" href="mensajes.html">Mensajes rápidos</a>
-    <a href="senas.html">Lengua de señas</a>
-    <a href="historial.html">Historial</a>
-  </nav>
-</header>
-<main class="container page-container">
-  <div class="page-intro"><a class="back-link" href="index.html">← Volver al inicio</a><span class="eyebrow">CONECTA+ / Comunicación cotidiana</span><h1>Mensajes rápidos</h1></div>
-  
-<section class="section compact-section">
-  <p class="lead">Selecciona una frase para mostrarla en pantalla o reproducirla en voz alta.</p>
-  <div class="quick-grid" id="quick-messages">
-    <button class="quick-card" data-message="Hola, buenos días.">👋<span>Hola, buenos días</span></button>
-    <button class="quick-card" data-message="Por favor, necesito ayuda.">🆘<span>Necesito ayuda</span></button>
-    <button class="quick-card" data-message="¿Cuánto cuesta este producto?">🏷️<span>¿Cuánto cuesta?</span></button>
-    <button class="quick-card" data-message="No puedo escuchar. ¿Puede escribir, por favor?">✍️<span>Por favor, escriba</span></button>
-    <button class="quick-card" data-message="Necesito una cita, por favor.">📅<span>Necesito una cita</span></button>
-    <button class="quick-card" data-message="Muchas gracias por su atención.">💙<span>Muchas gracias</span></button>
-    <button class="quick-card" data-message="¿Dónde queda el baño?">📍<span>¿Dónde queda el baño?</span></button>
-    <button class="quick-card" data-message="¿Puede repetirlo más despacio?">🔁<span>Puede repetirlo</span></button>
-  </div>
-  <div class="selected-message">
-    <label for="selected-text">Mensaje seleccionado</label>
-    <textarea id="selected-text" rows="3" placeholder="Selecciona una frase o escribe tu propio mensaje..."></textarea>
-    <div class="button-row">
-      <button class="btn btn-primary" id="speak-quick">🔊 Reproducir voz</button>
-      <button class="btn btn-light" id="copy-quick">Copiar mensaje</button>
-      <button class="btn btn-light" id="save-quick">Guardar</button>
-    </div>
-  </div>
-</section>
 
-</main>
-<footer>© 2026 CONECTA+ · La comunicación nos une, sin barreras.</footer>
-<script src="app.js"></script>
+  <title>CONECTA+ | Mensajes</title>
+
+  <link rel="stylesheet" href="estilos.css">
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ENCABEZADO -->
+  <header class="topbar">
+
+    <a class="brand" href="index.html">
+      <span class="brand-mark">C+</span>
+      <span>CONECTA<span class="plus">+</span></span>
+    </a>
+
+    <button class="menu-toggle"
+      aria-label="Abrir menú"
+      aria-expanded="false">
+      ☰
+    </button>
+
+    <nav class="nav">
+      <a href="index.html">Inicio</a>
+      <a href="senas.html">Cámara y señas</a>
+      <a href="voz-texto.html">Voz a texto</a>
+      <a class="active" href="mensajes.html">Mensajes</a>
+    </nav>
+
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="container page">
+
+    <a class="back-link" href="index.html">
+      ← Volver al inicio
+    </a>
+
+    <!-- TÍTULO -->
+    <div class="page-heading">
+
+      <span class="eyebrow">Mensajes accesibles</span>
+
+      <h1>Comunícate con frases rápidas</h1>
+
+      <p>
+        Selecciona una frase para comunicarte fácilmente.
+        CONECTA+ reproducirá automáticamente el mensaje con voz en español.
+      </p>
+
+    </div>
+
+    <!-- PANEL DE MENSAJES -->
+    <section class="panel">
+
+      <h2>Frases rápidas</h2>
+
+      
+<div class="quick-grid">
+
+  <!-- SALUDOS -->
+  <button class="quick-card" type="button" data-message="Hola, buenos días." data-speak="true">
+    👋 <span>Hola, buenos días</span>
+  </button>
+
+  <button class="quick-card" type="button" data-message="Buenas tardes." data-speak="true">
+    🌤️ <span>Buenas tardes</span>
+  </button>
+
+  <button class="quick-card" type="button" data-message="Buenas noches." data-speak="true">
+    🌙 <span>Buenas noches</span>
+  </button>
+
+  <button class="quick-card" type="button" data-message="¿Cómo estás?" data-speak="true">
+    😊 <span>¿Cómo estás?</span>
+  </button>
+
+  <button class="quick-card" type="button" data-message="Mucho gusto." data-speak="true">
+    🤝 <span>Mucho gusto</span>
+  </button>
+
+  <!-- COMUNICACIÓN -->
+  <button class="quick-card" type="button" data-message="Hola, soy sordo." data-speak="true">
+    👋 <span>Hola, soy sordo</span>
+  </button>
+
+  <button class="quick-card" type="button" data-message="Soy sordo y no puedo hablar." data-speak="true">
+    💬 <span>Soy sordo y no puedo hablar</span>
+  </button>
+
+  <button class="quick-card" type="button" data-message="Por favor, habla más despacio." data-speak="true">
+    🗣️ <span>Habla más despacio</span>
+  </button>
+
+  <button class="quick-card" type="button" data-message="Por favor, escribe lo que deseas decirme." data-speak="true">
+    ✍️ <span>Escríbeme, por favor</span>
+  </button>
+
+  <button class="quick-card" type="button" data-message="No entiendo, ¿puedes repetirlo?" data-speak="true">
+    🔁 <span>No entiendo, repite</span>
+  </button>
+
+  <!-- NECESIDADES Y AYUDA -->
+  <button class="quick-card" type="button" data-message="Por favor, ¿puedes ayudarme?" data-speak="true">
+    🤝 <span>Necesito ayuda</span>
+  </button>
+
+  <button class="quick-card" type="button" data-message="Necesito ir al baño." data-speak="true">
+    🚻 <span>Necesito ir al baño</span>
+  </button>
+
+  <button class="quick-card" type="button" data-message="Tengo una pregunta." data-speak="true">
+    ❓ <span>Tengo una pregunta</span>
+  </button>
+
+  <button class="quick-card" type="button" data-message="¿Dónde queda el baño?" data-speak="true">
+    🚻 <span>¿Dónde queda el baño?</span>
+  </button>
+
+  <button class="quick-card" type="button" data-message="Por favor, espera un momento." data-speak="true">
+    ⏳ <span>Espera un momento</span>
+  </button>
+
+  <!-- COMPRAS Y PAGOS -->
+  <button class="quick-card" type="button" data-message="¿Cuánto cuesta?" data-speak="true">
+    💰 <span>¿Cuánto cuesta?</span>
+  </button>
+
+  <button class="quick-card" type="button" data-message="Quiero comprar esto." data-speak="true">
+    🛍️ <span>Quiero comprar esto</span>
+  </button>
+
+  <button class="quick-card" type="button" data-message="¿Aceptan Yape?" data-speak="true">
+    📱 <span>¿Aceptan Yape?</span>
+  </button>
+
+  <button class="quick-card" type="button" data-message="¿Me puede dar una bolsa, por favor?" data-speak="true">
+    🛍️ <span>Quiero una bolsa</span>
+  </button>
+
+  <button class="quick-card" type="button" data-message="Muchas gracias." data-speak="true">
+    💙 <span>Muchas gracias</span>
+  </button>
+
+  <!-- TRANSPORTE Y UBICACIÓN -->
+  <button class="quick-card" type="button" data-message="¿Dónde está la salida?" data-speak="true">
+    🚪 <span>¿Dónde está la salida?</span>
+  </button>
+
+  <button class="quick-card" type="button" data-message="Necesito un taxi." data-speak="true">
+    🚕 <span>Necesito un taxi</span>
+  </button>
+
+  <button class="quick-card" type="button" data-message="¿Cuánto falta para llegar?" data-speak="true">
+    📍 <span>¿Cuánto falta?</span>
+  </button>
+
+  <!-- EXPRESIONES COTIDIANAS -->
+  <button class="quick-card" type="button" data-message="Sí, está bien." data-speak="true">
+    👍 <span>Sí, está bien</span>
+  </button>
+
+  <button class="quick-card" type="button" data-message="No, gracias." data-speak="true">
+    🙅 <span>No, gracias</span>
+  </button>
+
+  <button class="quick-card" type="button" data-message="Disculpa, por favor." data-speak="true">
+    🙏 <span>Disculpa</span>
+  </button>
+
+  <button class="quick-card" type="button" data-message="Hasta luego, que tengas un buen día." data-speak="true">
+    👋 <span>Hasta luego</span>
+  </button>
+
+</div>
+
+      <!-- INDICACIÓN -->
+      <p class="hint">
+        Toca cualquiera de las frases para reproducirla automáticamente.
+      </p>
+
+      <!-- ESTADO DE REPRODUCCIÓN -->
+      <p class="status"
+        id="messageStatus"
+        role="status"
+        aria-live="polite">
+
+        Selecciona una frase para escucharla.
+
+      </p>
+
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    © 2026 CONECTA+ · Comunicación accesible para todos
+  </footer>
+
 </body>
 </html>

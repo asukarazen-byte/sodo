@@ -1,0 +1,22 @@
+CONECTA+ — PROYECTO WEB
+
+CONTENIDO
+- index.html: página principal.
+- senas.html: vista previa de cámara y lectura en voz alta del texto.
+- voz-texto.html: reconocimiento de voz en español y lectura de transcripción.
+- mensajes.html: frases rápidas, escritura, copia y lectura en voz alta.
+- estilos.css: diseño adaptable.
+- app.js: funciones de cámara, voz, lectura y botones.
+
+CÓMO ABRIR
+1. Extrae el ZIP en una carpeta.
+2. Abre la carpeta con Visual Studio Code.
+3. Ejecuta el proyecto con la extensión Live Server (recomendado), o usa un servidor local.
+4. Abre index.html desde Live Server.
+5. Permite el acceso a cámara o micrófono cuando el navegador lo solicite.
+
+IMPORTANTE SOBRE LA LENGUA DE SEÑAS
+La página senas.html activa la cámara y muestra su vista previa. Esta versión NO interpreta automáticamente la Lengua de Señas Peruana. Para esa función real se debe desarrollar e integrar un modelo de visión artificial entrenado con un conjunto de datos de LSP y validado con personas sordas y especialistas. El área “Texto reconocido” queda preparada para recibir el resultado de ese modelo.
+
+VOZ EN ESPAÑOL
+La lectura utiliza SpeechSynthesis del navegador y solicita el idioma es-PE. Si el dispositivo no tiene una voz peruana instalada, el navegador puede utilizar otra voz disponible en español. El reconocimiento de voz utiliza Web Speech API y no está disponible en todos los navegadores.
